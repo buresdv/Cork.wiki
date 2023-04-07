@@ -6,12 +6,12 @@ There are two ways of getting Cork:
 
 This is the preferred way of getting Cork. Not only will you get unlimited access to the newest versions of Cork, you will also be supporting the development of Cork, and open source projects in general.
 
-#### Advantages
+### Advantages
 
 - Instant access to the newest versions of Cork.
 - Automatic updates.
 
-#### Disadvantages
+### Disadvantages
 
 - Price of 5€/month
 
