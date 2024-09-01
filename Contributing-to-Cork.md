@@ -34,9 +34,20 @@ This will bring up a list of languages. Select the language you will be translat
 8. Translate everything, and when you're done, do a PR!
 
 ## Some Protips and Pitfalls
-> [!NOTE]
+> [!TIP]
 > Some strings are plurals; this means they can have different forms depending on whether the string has the quantity of "Zero", "One", "Two", "Plural", etc. depending on the language. \
 These are denoted by the dropdown icon; to localize them, expand them and localize all applicable items within. You can also add a quantity that's not present in English (for example, Slovene also has a Dual, along with Singular and Plural): \
 ![](https://i.imgur.com/dLk03dO.jpg)
 
 # Contributing Code
+
+## Code Style
+
+Cork uses SwiftLint to enforce basic coding style, along with SwiftFormat to automatically format your code. Both configuration files are included in the repo. Before you submit code, make sure your code does not introduce any new SwiftLint warnings. If you have SwiftFormat installed, I'd really appreciate if you ran it on your files with the included configuration file.
+
+## Submitting PRs
+
+There are a few rules and tips regarding the submission of PRs:
+
+- Always submit PRs to `main`
+- I might change the branch of your PR, depending on what your code adds or changes. Don't be alarmed, this is pretty usual
