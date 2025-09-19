@@ -13,7 +13,7 @@ To share the relevant logs, please do the following steps:
 
 ### Filter the Relevant Logs
 1. Click on the Search field on the right of the toolbar,
-2. Write in `s:com.davidbures.cork` and press `Return` (`Enter`)
+2. Write in `s:eu.davidbures.cork` and press `Return` (`Enter`)
 
 ### Share Cork Logs with Us
 1. Click on one of the shown debug messages in the middle, and press `Command + A`. This will select all ávailable messages from Cork
