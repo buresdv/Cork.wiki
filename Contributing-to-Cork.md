@@ -1,43 +1,38 @@
 # Contributing Translations
 
+Cork uses [Crowdin](https://crowdin.com/) for translations. You can access the project [here](https://crowdin.com/project/cork).
+
 ## Before You Begin
 
-1. Install the latest stable version of Xcode
-2. Get the Cork source code. Go here: https://github.com/buresdv/Cork#instructions, then scroll down to the section Compiling Cork. There, follow these steps:
-- Installing Tuist and Its Prerequisites
-- Compiling Cork (Steps 1, 2 and 3)
+1. [Register a Crowdin account](https://accounts.crowdin.com/register)
 
-## Adding a New Language
+## Joining the Crowdin Project
 
-1. Open the top-level dropdown called "Cork", which has the App Store logo next to it, in the file browser in Xcode. Then open the `Project` sub-folder, then `Cork`; you will see a bunch of folders
+You have two options on how to join the project, depending on whether your language is already available.
 
-2. Towards the bottom, there's a file called Localizable. Open it: \
-![](https://i.imgur.com/Eq9JHkG.jpg) \
-If it doesn't open, right-click (or Option-click) on it and select Open As -> String Catalog: \
-![](https://i.imgur.com/47WrU1f.jpg)
+### My Language is Already Available
 
-3. You will see a list of all languages: \
-![](https://i.imgur.com/sMArNZG.jpg)
+If your language is already available:
 
-4. At the bottom left of the central window section, click the + (plus) icon: \
-![](https://i.imgur.com/2ve6RNJ.jpg) \
-This will bring up a list of languages. Select the language you will be translating into
+1. In the list of languages, click the triangle on the right side of your language to expand it
+<img width="1149" height="766" alt="Snímek obrazovky 2026-05-27 v 23 46 11" src="https://github.com/user-attachments/assets/3a9d6655-ff55-4396-af1e-4664bec574b6" />
+2. Click `Join`
+<img width="1149" height="766" alt="Snímek obrazovky 2026-05-27 v 23 46 11" src="https://github.com/user-attachments/assets/8a1ea70c-8d71-49cd-a3d7-1c95f478725b" />
+3. In the `Join Translation Team` dialog, write the following: **I want to translate Cork into my language**. 
+> [!NOTE]
+> While this exact message is not a requirement to get accepted, it makes it easier to distinguish people from bots.
+4. Wait to get accepted
 
-5. The new language will appear in the list of languages. Click on it: \
-![](https://i.imgur.com/NabZVKM.jpg)
+### My Language is not yet Available 
 
-6. You will now see a few new columns; you should focus on the column Default Localization and (language you selected, in my case Czech). 
+If your language is not available yet, I will need to create the language entry for you and add you manually.
 
-7. Default Localization is the English original, which you can't edit. You have to put your translation into the (language you selected, in my case Czech) column: \
-![](https://i.imgur.com/jl9bpVv.jpg)
-
-8. Translate everything, and when you're done, do a PR!
-
-## Some Protips and Pitfalls
-> [!TIP]
-> Some strings are plurals; this means they can have different forms depending on whether the string has the quantity of "Zero", "One", "Two", "Plural", etc. depending on the language. \
-These are denoted by the dropdown icon; to localize them, expand them and localize all applicable items within. You can also add a quantity that's not present in English (for example, Slovene also has a Dual, along with Singular and Plural): \
-![](https://i.imgur.com/dLk03dO.jpg)
+To get access:
+1. Join the Cork [Discord](https://discord.gg/hhgC3mGwKK) or [Mattermost](https://chat.rikidar.eu) server
+2. Send me a private message, stating which language you want to translate
+   - On Discord, my name is `David Bureš`
+   - On Mattermost, my name is `rikidar-david`
+3. Wait to get accepted
 
 # Contributing Code
 
