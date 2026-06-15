@@ -1,6 +1,6 @@
 # Contributing Translations
 
-Cork uses [Crowdin](https://crowdin.com/) for translations. You can access the project [here](https://crowdin.com/project/cork).
+Cork uses [Crowdin](https://crowdin.com/) for translations. You can access the project [here](https://rikidar.crowdin.com/u/projects/2).
 
 ## Before You Begin
 
